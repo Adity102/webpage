@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Gaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Infinity</div>
+        <nav class="nav-links">
+            <a href="#" class="nav-item">Worlds</a>
+            <a href="#" class="nav-item">User</a>
+            <a href="#" class="nav-item">Tournaments</a>
+            <a href="#" class="nav-item">Players</a>
+            <a href="#" class="nav-item">Support</a>
+        </nav>
+        <div class="nav-icons">
+            <button class="icon-btn">   <img src="icons8-connection-50.png" alt="Cross-Platform"/></button>
+            <button class="icon-btn">   <img src="icons8-centralized-network-50.png" alt="Cross-Platform"/></button>
+        </div>
+    </header>
+    <main class="hero-container">
+        <section class="left-box">
+            <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-text">4.9 • 2.4M active players</span>
+            </div>
+            <h1>Enter infinite realities.</h1>
+            <p class="description">
+                Dive into immersive virtual worlds where any truth is possible. 
+                Team up with friends, compete globally, and experience the 
+                future of gaming in full VR.
+            </p>
+            <div class="cta-buttons">
+                <button class="btn-join" id="joinBtn">Join Now <i class="fa-solid fa-arrow-right"></i></button>
+                <button class="btn-system" id="systemBtn"><i class="fa-regular fa-circle-check"></i> System Check</button>
+            </div>
+            <div class="features">
+                <div class="feat-item" data-name="Cross-Platform">
+                    <div class="feat-icon">
+                    <img src="icons8-stackshare-50.png" alt="Cross-Platform"/>
+                    </div>
+                    <p>Cross-Platform</p>
+                </div>
+                <div class="feat-item" data-name="Real Players">
+                    <div class="feat-icon">
+                        <img src="icons8-community-50.png" alt="Cross-Platform"/>
+                    </div>
+                    <p>Real Players</p>
+                </div>
+                <div class="feat-item" data-name="Live Events">
+                    <div class="feat-icon">   <img src="icons8-plus-50.png" alt="Cross-Platform"/></div>
+                    <p>Live Events</p>
+                </div>
+            </div>
+        </section>
+        <section class="right-box">
+            <div class="image-wrapper" id="dropZone">
+                <div class="online-badge">
+                    <span class="dot"></span> <span id="onlineCount">2,400</span> Online
+                </div>
+                
+                <img src="" alt="Uploaded Gaming Image" class="hero-img" id="heroImage" style="display: none;">
+
+                <div class="upload-placeholder" id="uploadPlaceholder">
+                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    <p>Click to Upload Gaming Image</p>
+                    <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                    <button class="btn-upload" type="button" onclick="document.getElementById('imageInput').click()">Select File</button>
+                </div>
+                <div class="stats-overlay">
+                    <div class="stat-card">
+                        <h2>50+</h2>
+                        <p>African Games</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>24/7</h2>
+                        <p>Global Servers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
